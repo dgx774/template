@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- ============================================================
+  🌍 W1 · YOUR FIRST LIVE WEBSITE / შენი პირველი ცოცხალი საიტი
+  EDIT the three 🟩 zones below. Save. That's hosting.
+  დარედაქტირე მხოლოდ 🟩 ზონები. შეინახე. მთავარი!
+============================================================ -->
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Live Site</title>
+<style>
+  /* 🟩 ZONE 1 — your color. Change this ONE word to recolor the whole page.
+     Try:  tomato · gold · mediumseagreen · deepskyblue · hotpink */
+  :root { --accent: tomato; }
+
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh;
+    background: #0b1220;
+    color: #e8eefc;
+    font-family: "Segoe UI", "Noto Sans Georgian", system-ui, sans-serif;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+  }
+  .card {
+    max-width: 640px;
+    width: 100%;
+    background: #101a2e;
+    border: 2px solid var(--accent);
+    border-radius: 18px;
+    padding: 32px 28px;
+    box-shadow: 0 0 40px color-mix(in srgb, var(--accent) 35%, transparent);
+  }
+  h1 { font-size: clamp(28px, 6vw, 44px); line-height: 1.15; }
+  h1 .wave { color: var(--accent); }
+  .tag {
+    display: inline-block;
+    margin: 14px 0 18px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent) 18%, transparent);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: .04em;
+  }
+  p { font-size: 17px; line-height: 1.6; color: #c6d2ea; }
+  ul { margin: 18px 0 6px; padding-left: 22px; }
+  li { font-size: 16px; line-height: 1.9; }
+  li::marker { color: var(--accent); }
+  footer {
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px dashed #33415e;
+    font-size: 13px;
+    color: #8fa1c4;
+  }
+  footer b { color: var(--accent); }
+</style>
+</head>
+<body>
+  <main class="card">
+    <h1><span class="wave">👋</span> <!-- 🟩 ZONE 2 — your name and your line -->
+      I'm <strong>NINO</strong> and this page is <em>actually on the internet</em>.</h1>
+    <span class="tag">LIVE · re:school internet kids</span>
+    <p>Right now this sentence is traveling across cables as tiny packets.
+       A computer somewhere else agreed to store it and send it to me.
+       I am the owner of that computer's guest room.</p>
+    <ul> <!-- 🟩 ZONE 3 — three facts about YOU -->
+      <li>Fact one: …</li>
+      <li>Fact two: …</li>
+      <li>Fact three: …</li>
+    </ul>
+    <footer>hosted by <b>me</b> · port 443 · https · no server admin allowed 🙂</footer>
+  </main>
+</body>
+</html>
